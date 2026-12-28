@@ -1,0 +1,8 @@
+{
+  "synthetic": true,
+  "items": [
+    { "id": "sample-1", "amount": 10 },
+    { "id": "sample-2", "amount": 20 }
+  ],
+  "expectedTotal": 30
+}
